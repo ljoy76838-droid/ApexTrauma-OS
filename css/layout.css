@@ -547,3 +547,5 @@ a {
     display: none;
   }
 }
+
+.mci-banner[hidden] { display: none; }
